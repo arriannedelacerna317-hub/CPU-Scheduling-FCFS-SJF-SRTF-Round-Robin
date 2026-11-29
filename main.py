@@ -348,13 +348,13 @@ class CompareView(tk.Frame):
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("CPU Scheduling Simulator")
+        self.title("QuantaSim")
         self.geometry("1360x800")
         self.minsize(1100, 700)
         self.configure(bg=BG)
         self.rows, self.view_frames = [], []
         self._style()
-        tk.Label(self, text="CPU Scheduling Simulator", bg=BG, fg=NAVY,
+        tk.Label(self, text="QuantaSim", bg=BG, fg=NAVY,
                  font=("Segoe UI", 20, "bold")).pack(anchor="w", padx=16, pady=(10, 8))
         body = tk.Frame(self, bg=BG)
         body.pack(fill="both", expand=True, padx=12, pady=(0, 12))
