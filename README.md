@@ -1,1 +1,1 @@
-# CPU-Scheduling-FCFS-SJF-SRTF-Round-Robin
+# CPU Scheduling Simulator: FCFS, SJF, SRTF and Round Robin
