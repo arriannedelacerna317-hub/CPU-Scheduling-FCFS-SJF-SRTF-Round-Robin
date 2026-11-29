@@ -57,7 +57,3 @@ The program has two parts: a scheduling engine that does the calculations, and a
 - RT = first CPU time − AT
 
 Ties are broken by earlier arrival. If no process is ready, the CPU is shown as idle.
-
-## Author
-
-Your Name, Platform Technologies Final Project
